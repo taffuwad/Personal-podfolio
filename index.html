@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TAF Fuwad | Full Stack Developer</title>
+  <meta name="description" content="TAF Fuwad - MERN Stack and Full Stack Developer crafting polished digital experiences with clean code.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <nav class="site-nav" id="navbar" aria-label="Primary navigation">
+    <a href="#home" class="brand">TAF<span>.</span></a>
+
+    <div class="desktop-links" aria-label="Primary links">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#services" class="nav-link" data-section="services">Services</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="5"></circle>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+
+      <button class="hamburger" id="hamburgerBtn" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <button class="mobile-close" id="mobileClose" type="button" aria-label="Close menu">&times;</button>
+    <a href="#home" class="mobile-link active" data-section="home">Home</a>
+    <a href="#about" class="mobile-link" data-section="about">About</a>
+    <a href="#skills" class="mobile-link" data-section="skills">Skills</a>
+    <a href="#projects" class="mobile-link" data-section="projects">Projects</a>
+    <a href="#services" class="mobile-link" data-section="services">Services</a>
+    <a href="#contact" class="mobile-link" data-section="contact">Contact</a>
+  </aside>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Hello</span>
+          <h1>I'm TAF Fuwad</h1>
+          <h2>MERN Stack &amp;<br>Full Stack Developer</h2>
+          <p>Crafting premium digital experiences with clean code, thoughtful interfaces, and a friendly touch.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Hire Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="portrait-illustration">
+            <img src="assets/hero-avatar.png" alt="TAF Fuwad illustrated portrait">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container narrow">
+        <h2 class="section-title about-heading">About Me</h2>
+        <div class="section-divider about-divider"></div>
+        <div class="about-copy">
+          <p class="about-p">I build things for the web. Not just websites, but experiences that feel personal, polished, and purposeful.</p>
+          <p class="about-p">My journey started with curiosity for how things work. Today, I craft full-stack applications with React, Node, and MongoDB while balancing clean code with delightful UI.</p>
+          <p class="about-p">I believe the best interfaces are calm, fast, and easy to trust. That is why I care about typography, spacing, performance, and the small interactions people actually feel.</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <strong class="stat-number" data-count="1">0</strong>
+            <span>years experience</span>
+          </article>
+          <article class="stat-card">
+            <strong class="stat-number" data-count="5">0</strong>
+            <span>projects shipped</span>
+          </article>
+          <article class="stat-card">
+            <strong class="stat-number" data-count="100">0</strong>
+            <span>satisfaction</span>
+          </article>
+          <article class="stat-card">
+            <strong class="stat-number">Global</strong>
+            <span>remote worldwide</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title skills-heading">Skills</h2>
+          <div class="section-divider skills-divider"></div>
+        </header>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title projects-heading">Projects</h2>
+          <div class="section-divider projects-divider"></div>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-image project-image-one">
+              <svg viewBox="0 0 600 340" role="img" aria-label="EcoTrack dashboard preview">
+                <rect width="600" height="340" fill="var(--project-bg-a)"></rect>
+                <rect x="52" y="58" width="496" height="224" rx="8" fill="var(--bg-card)" stroke="var(--border-strong)"></rect>
+                <rect x="84" y="92" width="130" height="128" rx="8" fill="var(--accent-soft)"></rect>
+                <path d="M258 220V120M316 220V154M374 220V102M432 220V138M490 220V86" stroke="var(--accent)" stroke-width="18" stroke-linecap="round"></path>
+                <path d="M84 252h372" stroke="var(--border-strong)" stroke-width="8" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>EcoTrack</h3>
+              <p>Full-stack carbon footprint tracker with dashboards, data visualization, and a clean React workflow.</p>
+              <div class="tags">
+                <span>React</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Open EcoTrack live demo">Live Demo &rarr;</a>
+                <a href="#" class="muted" aria-label="Open EcoTrack GitHub repository">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image project-image-two">
+              <svg viewBox="0 0 600 340" role="img" aria-label="Portfolio Pro preview">
+                <rect width="600" height="340" fill="var(--project-bg-b)"></rect>
+                <rect x="68" y="68" width="464" height="204" rx="8" fill="var(--bg-card)" stroke="var(--border-strong)"></rect>
+                <rect x="98" y="100" width="160" height="28" rx="8" fill="var(--accent)"></rect>
+                <rect x="98" y="148" width="208" height="16" rx="8" fill="var(--text-muted)" opacity=".45"></rect>
+                <rect x="98" y="180" width="176" height="16" rx="8" fill="var(--text-muted)" opacity=".35"></rect>
+                <rect x="346" y="96" width="118" height="118" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="4"></rect>
+                <path d="M98 236h366" stroke="var(--border-strong)" stroke-width="8" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Pro</h3>
+              <p>Premium portfolio template with smooth animation, responsive sections, and modern vanilla CSS.</p>
+              <div class="tags">
+                <span>GSAP</span>
+                <span>Vanilla CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" aria-label="Open Portfolio Pro live demo">Live Demo &rarr;</a>
+                <a href="#" class="muted" aria-label="Open Portfolio Pro GitHub repository">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-header">
+          <h2 class="section-title services-heading">Services</h2>
+          <div class="section-divider services-divider"></div>
+        </header>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="icon-frame responsive-icon" aria-hidden="true">
+              <div class="res-container">
+                <div class="loader"></div>
+                <div class="loader"></div>
+                <div class="loader"></div>
+              </div>
+            </div>
+            <h3>Responsive Websites</h3>
+            <p>Pixel-polished layouts that stay readable, fast, and balanced on every screen size.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-frame" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M9 5h10v10"></path><path d="M5 7v12h12"></path></svg></div>
+            <h3>Landing Pages</h3>
+            <p>Focused pages made to capture attention, explain the offer, and drive action.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-frame" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V5h12v16M9 9h1M14 9h1M9 13h1M14 13h1"></path></svg></div>
+            <h3>Business Websites</h3>
+            <p>Professional web presence that builds trust and helps customers find what matters.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-frame" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"></rect><rect x="13" y="4" width="7" height="7" rx="1"></rect><rect x="4" y="13" width="7" height="7" rx="1"></rect><rect x="13" y="13" width="7" height="7" rx="1"></rect></svg></div>
+            <h3>Portfolio Websites</h3>
+            <p>Showcase sites that make the work easy to scan and memorable to explore.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-frame" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"></circle><path d="M12 2c3 3 3 17 0 20M2 12c3-3 17-3 20 0M4 5c5 1 14 10 16 15"></path></svg></div>
+            <h3>React Applications</h3>
+            <p>Dynamic, component-driven experiences built with practical modern patterns.</p>
+          </article>
+          <article class="service-card">
+            <div class="icon-frame" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7h-6a4 4 0 0 0-4 4v1"></path><path d="m17 4 3 3-3 3"></path><path d="M4 17h6a4 4 0 0 0 4-4v-1"></path><path d="m7 20-3-3 3-3"></path></svg></div>
+            <h3>Website Redesign</h3>
+            <p>Refresh outdated pages with stronger structure, sharper visuals, and better UX.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container narrow">
+        <header class="section-header">
+          <h2 class="section-title contact-heading">Let's work together</h2>
+          <div class="section-divider contact-divider"></div>
+          <p>Have a project in mind? I would love to hear about it.</p>
+        </header>
+
+        <form class="contact-form" id="contactForm" action="https://formsubmit.co/taffuwad7x@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from portfolio">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" id="formNext">
+          <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+
+          <div class="field">
+            <input type="text" id="nameInput" name="name" placeholder=" " required>
+            <label for="nameInput">Your name</label>
+          </div>
+          <div class="field">
+            <input type="email" id="emailInput" name="email" placeholder=" " required>
+            <label for="emailInput">Email address</label>
+          </div>
+          <div class="field">
+            <textarea id="messageInput" name="message" rows="5" placeholder=" " required></textarea>
+            <label for="messageInput">Message</label>
+          </div>
+          <button class="btn send-btn" id="sendBtn" type="submit">Send Message &rarr;</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>TAF Fuwad</span> | MERN Stack Developer | 2026
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+  <div class="toast" id="toast" role="status" aria-live="polite">Message sent successfully.</div>
+</body>
+</html>

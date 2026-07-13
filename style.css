@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Elsie:wght@400;900&family=Quintessential&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Elsie:wght@400;900&family=Quicksand:wght@300..700&family=Quintessential&display=swap');
 :root,
 [data-theme="dark"] {
   --bg-primary: #0e0e11;
@@ -95,20 +97,26 @@ textarea {
 
 button {
   cursor: pointer;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 h1,
 h2,
 h3 {
   color: var(--text-primary);
-  font-family: Satoshi, Inter, sans-serif;
-  font-weight: 700;
+  font-family: "Elsie", serif;
+  font-weight: 900;
+  font-style: normal;
   letter-spacing: 0;
 }
 
 p {
   color: var(--text-secondary);
   line-height: 1.75;
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
 }
 
 .container {
